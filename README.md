@@ -7,6 +7,7 @@ This repository contains a practical, future-focused study path for becoming an 
 | Item | Purpose | Link |
 |---|---|---|
 | Q&A study sheet | Concept revision + interview prep | [resources/ai-engineer-roadmap-qa.md](resources/ai-engineer-roadmap-qa.md) |
+| Recent interview questions | Latest GitHub + YouTube question bank | [resources/recent-interview-questions-2026.md](resources/recent-interview-questions-2026.md) |
 | In-depth guide | Detailed skills, tools, deliverables, milestones | [resources/ai-engineer-roadmap-deep-dive.md](resources/ai-engineer-roadmap-deep-dive.md) |
 | Internet-backed examples | Real-world applied examples with references | [resources/ai-engineer-roadmap-deep-dive.md#internet-backed-examples](resources/ai-engineer-roadmap-deep-dive.md#internet-backed-examples) |
 | Internet-sourced references | Curated links for continued study | [resources/ai-engineer-roadmap-deep-dive.md#internet-sourced-references](resources/ai-engineer-roadmap-deep-dive.md#internet-sourced-references) |
