@@ -18,18 +18,10 @@
 ## Visual Roadmap (Quick View)
 
 ```mermaid
-flowchart TB
-    A["1. Foundations"]
-    B["2. ML Fundamentals"]
-    C["3. Deep Learning + LLM Basics"]
-    D["4. Prompting + LLM APIs"]
-    E["5. RAG + Retrieval"]
-    F["6. Agentic AI"]
-    G["7. Evaluation + Observability"]
-    H["8. Production + Security + MLOps"]
-    I["9. Career + Portfolio"]
-
-    A --> B --> C --> D --> E --> F --> G --> H --> I
+flowchart LR
+    A["1 Foundations"] --> B["2 ML"] --> C["3 DL+LLM"] --> D["4 Prompt+API"] --> E["5 RAG"] --> F["6 Agents"] --> G["7 Eval+Obs"] --> H["8 Prod+Sec+MLOps"] --> I["9 Career+Portfolio"]
+    classDef step fill:#f6f8fa,stroke:#57606a,color:#24292f,stroke-width:1px;
+    class A,B,C,D,E,F,G,H,I step;
 ```
 
 Quick legend:
