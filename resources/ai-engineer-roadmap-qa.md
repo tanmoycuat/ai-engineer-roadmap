@@ -18,19 +18,25 @@
 ## Visual Roadmap (Quick View)
 
 ```mermaid
-flowchart TD
-    A[1. Foundations<br/>Python • Math • SQL • Git]
-    B[2. ML Fundamentals<br/>Supervised • Unsupervised • Metrics]
-    C[3. Deep Learning & LLM Basics<br/>Transformers • Embeddings]
-    D[4. Prompting & LLM APIs<br/>Structured Output • Reliability]
-    E[5. RAG & Vector Search<br/>Chunking • Retrieval • Reranking]
-    F[6. Agentic AI<br/>Tools • Planning • Guardrails]
-    G[7. Evaluation & Observability<br/>Golden Sets • Tracing • Cost]
-    H[8. Production, Security, MLOps<br/>CI/CD • Monitoring • Safety]
-    I[9. Career & Portfolio<br/>3 End-to-End Projects]
+flowchart TB
+    A["1. Foundations"]
+    B["2. ML Fundamentals"]
+    C["3. Deep Learning + LLM Basics"]
+    D["4. Prompting + LLM APIs"]
+    E["5. RAG + Retrieval"]
+    F["6. Agentic AI"]
+    G["7. Evaluation + Observability"]
+    H["8. Production + Security + MLOps"]
+    I["9. Career + Portfolio"]
 
     A --> B --> C --> D --> E --> F --> G --> H --> I
 ```
+
+Quick legend:
+- **1** Python, Math, SQL, Git
+- **5** Chunking, hybrid retrieval, reranking
+- **7** Quality evals, tracing, cost tracking
+- **8** CI/CD, monitoring, guardrails
 
 <a id="sec1"></a>
 ## 1) Foundations (Python, Math, Data, Git)
