@@ -8,6 +8,11 @@ This repository contains a practical, future-focused study path for becoming an 
 |---|---|---|
 | Main study map | Navigate all available materials | [resources/index.md](resources/index.md) |
 | Q&A study sheet | Concept revision + interview prep | [resources/ai-engineer-roadmap-qa.md](resources/ai-engineer-roadmap-qa.md) |
+| Visual roadmap | Quick sequence overview | [resources/ai-engineer-roadmap-qa.md#visual-roadmap](resources/ai-engineer-roadmap-qa.md#visual-roadmap) |
+
+## Repository Link
+
+- GitHub: [https://github.com/tanmoycuat/ai-engineer-roadmap](https://github.com/tanmoycuat/ai-engineer-roadmap)
 
 ## Recommended Study Flow
 

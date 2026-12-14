@@ -4,16 +4,17 @@
 
 | Section | Topic | Questions |
 |---|---|---|
-| 1 | Foundations (Python, Math, Data, Git) | Q1–Q5 |
-| 2 | ML Fundamentals | Q6–Q10 |
-| 3 | Deep Learning and LLM Basics | Q11–Q14 |
-| 4 | Prompt Engineering and LLM API Usage | Q15–Q17 |
-| 5 | RAG and Vector Search | Q18–Q22 |
-| 6 | Agentic AI and Tool Use | Q23–Q26 |
-| 7 | Evaluation, Observability, Cost | Q27–Q30 |
-| 8 | Production, Security, and MLOps | Q31–Q34 |
-| 9 | Career and Portfolio Strategy (Future-Proofing) | Q35–Q38 |
+| 1 | [Foundations (Python, Math, Data, Git)](#sec1) | Q1–Q5 |
+| 2 | [ML Fundamentals](#sec2) | Q6–Q10 |
+| 3 | [Deep Learning and LLM Basics](#sec3) | Q11–Q14 |
+| 4 | [Prompt Engineering and LLM API Usage](#sec4) | Q15–Q17 |
+| 5 | [RAG and Vector Search](#sec5) | Q18–Q22 |
+| 6 | [Agentic AI and Tool Use](#sec6) | Q23–Q26 |
+| 7 | [Evaluation, Observability, Cost](#sec7) | Q27–Q30 |
+| 8 | [Production, Security, and MLOps](#sec8) | Q31–Q34 |
+| 9 | [Career and Portfolio Strategy (Future-Proofing)](#sec9) | Q35–Q38 |
 
+<a id="visual-roadmap"></a>
 ## Visual Roadmap (Quick View)
 
 ```mermaid
@@ -31,6 +32,7 @@ flowchart TD
     A --> B --> C --> D --> E --> F --> G --> H --> I
 ```
 
+<a id="sec1"></a>
 ## 1) Foundations (Python, Math, Data, Git)
 
 **Q1. Why is Python still the default language for AI engineering?**  
@@ -48,6 +50,7 @@ A4. Reproducibility and collaboration: model changes, prompt changes, eval confi
 **Q5. Which Python topics should be mastered early?**  
 A5. Data structures, async basics, type hints, APIs, testing, and clean packaging/module design.
 
+<a id="sec2"></a>
 ## 2) ML Fundamentals
 
 **Q6. Supervised vs unsupervised learning?**  
@@ -65,6 +68,7 @@ A9. Depends on business cost: accuracy for balanced data, precision/recall/F1 fo
 **Q10. Why build baseline models first?**  
 A10. Baselines provide a performance floor and reveal whether complex models are worth the added cost and complexity.
 
+<a id="sec3"></a>
 ## 3) Deep Learning and LLM Basics
 
 **Q11. When should you use CNNs vs Transformers?**  
@@ -79,6 +83,7 @@ A13. Their attention mechanism handles long-range dependencies and powers state-
 **Q14. Fine-tune or prompt an existing model first?**  
 A14. Start with prompting and retrieval; fine-tune only when repeated gaps remain and you have quality task-specific data.
 
+<a id="sec4"></a>
 ## 4) Prompt Engineering and LLM API Usage
 
 **Q15. What makes a prompt production-ready?**  
@@ -90,6 +95,7 @@ A16. Structured outputs reduce downstream failures and make LLM behavior easier 
 **Q17. How do you reduce hallucinations without fine-tuning?**  
 A17. Ground generation with retrieval, constrain prompts, cite sources, and reject low-confidence responses.
 
+<a id="sec5"></a>
 ## 5) RAG and Vector Search
 
 **Q18. What problem does RAG solve?**  
@@ -107,6 +113,7 @@ A21. They reorder retrieved results by contextual relevance, often improving fin
 **Q22. How do you evaluate a RAG system?**  
 A22. Use retrieval metrics (recall@k), groundedness/faithfulness checks, and task-level answer quality on a golden dataset.
 
+<a id="sec6"></a>
 ## 6) Agentic AI and Tool Use
 
 **Q23. What is an AI agent in practical terms?**  
@@ -121,6 +128,7 @@ A25. Tool misuse, infinite loops, bad planning, stale memory/context drift, and 
 **Q26. How do you make agents safer?**  
 A26. Add tool allowlists, execution limits, approval gates for risky actions, and strong observability.
 
+<a id="sec7"></a>
 ## 7) Evaluation, Observability, Cost
 
 **Q27. Why is evaluation the most important AI engineering skill now?**  
@@ -135,6 +143,7 @@ A29. Prompt/version, model config, latency, token usage, retrieved context, outp
 **Q30. How do you reduce LLM cost without losing quality?**  
 A30. Use caching, prompt compression, routing by task complexity, and smaller models where they meet quality targets.
 
+<a id="sec8"></a>
 ## 8) Production, Security, and MLOps
 
 **Q31. What does “production-ready AI app” mean?**  
@@ -149,6 +158,7 @@ A33. Unit/integration tests, eval suite checks, schema checks, policy checks, an
 **Q34. Why is model/version registry important?**  
 A34. It ensures traceability and reproducibility across model, prompt, retrieval index, and deployment versions.
 
+<a id="sec9"></a>
 ## 9) Career and Portfolio Strategy (Future-Proofing)
 
 **Q35. What portfolio projects best prove AI engineering readiness?**  
