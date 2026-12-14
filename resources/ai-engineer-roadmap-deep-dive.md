@@ -136,20 +136,26 @@ Recommended cadence:
 ### Learning goals
 - Build tool-using workflows safely
 - Control plan/act/observe loops
+- Build a reusable harness for agent loop and tool-call testing
 
 ### Deep topics
 - Tool selection and tool schema design
+- Tool-calling patterns (single call, parallel calls, fallback calls)
+- Loop architecture (plan-act-observe, ReAct-style loops, stop/exit criteria)
 - State management and memory boundaries
 - Timeout/retry strategies and loop guards
 - Human-in-the-loop checkpoints for sensitive actions
 
 ### Hands-on deliverables
 - Agent workflow with 2–3 tools (search, calculator, API)
+- Agent harness with canned scenarios for success/failure/edge cases
+- Tool-call contract tests (schema validation, retries, fallback behavior)
 - Safety policy (allow/deny list + action budget)
 - Trace log for each step (inputs, decisions, outcomes)
 
 ### Exit criteria
 - Agent has bounded behavior and measurable success rate
+- You can explain loop design decisions and prove them via harness tests
 - You can explain and reproduce failure modes
 
 ---

@@ -115,16 +115,16 @@ A22. Use retrieval metrics (recall@k), groundedness/faithfulness checks, and tas
 ## 6) Agentic AI and Tool Use
 
 **Q23. What is an AI agent in practical terms?**  
-A23. A system that plans steps, uses tools/APIs, and iterates toward a goal with state and control logic.
+A23. A system that plans steps, uses tools/APIs through explicit **tool-calling**, and runs a controlled decision loop toward a goal.
 
 **Q24. When should you avoid agent loops?**  
 A24. For simple deterministic tasks where direct tool calls are cheaper, safer, and easier to debug.
 
 **Q25. Biggest failure modes in agents?**  
-A25. Tool misuse, infinite loops, bad planning, stale memory/context drift, and unsafe action execution.
+A25. Tool misuse, infinite loops, bad planning, stale memory/context drift, unsafe action execution, and weak loop stop conditions.
 
 **Q26. How do you make agents safer?**  
-A26. Add tool allowlists, execution limits, approval gates for risky actions, and strong observability.
+A26. Add tool allowlists, execution limits, approval gates for risky actions, strong observability, and a test **harness** that validates loop behavior and tool-calling correctness.
 
 <a id="sec7"></a>
 ## 7) Evaluation, Observability, Cost
