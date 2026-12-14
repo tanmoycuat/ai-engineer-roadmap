@@ -1,5 +1,19 @@
 # AI Engineer Roadmap — Future Q&A Study Sheet
 
+## Index
+
+| Section | Topic | Questions |
+|---|---|---|
+| 1 | Foundations (Python, Math, Data, Git) | Q1–Q5 |
+| 2 | ML Fundamentals | Q6–Q10 |
+| 3 | Deep Learning and LLM Basics | Q11–Q14 |
+| 4 | Prompt Engineering and LLM API Usage | Q15–Q17 |
+| 5 | RAG and Vector Search | Q18–Q22 |
+| 6 | Agentic AI and Tool Use | Q23–Q26 |
+| 7 | Evaluation, Observability, Cost | Q27–Q30 |
+| 8 | Production, Security, and MLOps | Q31–Q34 |
+| 9 | Career and Portfolio Strategy (Future-Proofing) | Q35–Q38 |
+
 ## Visual Roadmap (Quick View)
 
 ```mermaid
