@@ -220,6 +220,90 @@ Recommended cadence:
 
 ---
 
+<a id="internet-backed-examples"></a>
+## Internet-Backed Examples and Applied Knowledge
+
+### Example A: Production RAG improvement loop (Stage 5 + 7)
+
+**Scenario:** Your document assistant gives vague or partially grounded answers.  
+**Applied pattern (from AWS Agentic AI Lens guidance):**
+- Start with structure-aware chunking (not only fixed-size chunking)
+- Use hybrid retrieval (keyword + vector) where corpus requires exact term matching
+- Add reranking after first-pass retrieval
+- Track retrieval latency budgets separately (embedding/search/rerank)
+- Evaluate each change with **Recall@k**, **nDCG@k**, and groundedness checks
+
+**Execution example:**
+1. Baseline: vector-only top-5 retrieval
+2. Iteration 1: hybrid retrieval, compare Recall@5 lift
+3. Iteration 2: reranker on top-50 candidates, compare nDCG@10 + final answer quality
+4. Gate rollout only if quality improves without breaching latency budget
+
+### Example B: Prompt injection hardening path (Stage 8)
+
+**Scenario:** Users can upload documents; model sometimes follows malicious instructions from documents.  
+**Applied pattern (from OWASP LLM Prompt Injection Prevention Cheat Sheet):**
+- Treat all external documents as untrusted input
+- Separate trusted instructions from untrusted data in prompt structure
+- Apply least-privilege tool access
+- Validate tool parameters strictly before execution
+- Add monitoring + incident response workflow for suspicious prompts/tool calls
+
+**Execution example:**
+1. Build an allowlist for tools/actions
+2. Add pre-execution policy checks for tool arguments
+3. Add post-response checks for leakage patterns
+4. Log blocked/allowed events and review false positives weekly
+
+### Example C: Observability-by-default for LLM apps (Stage 7)
+
+**Scenario:** Team cannot explain sudden latency/cost spikes after prompt updates.  
+**Applied pattern (from OpenTelemetry GenAI observability guidance):**
+- Emit standardized traces/metrics/events for model calls and tool calls
+- Track token usage (input/output), duration, model name, and prompt version
+- Correlate regressions to prompt/model/deployment changes
+
+**Execution example:**
+1. Instrument LLM + retrieval spans
+2. Build dashboard: p95 latency, tokens/request, cost/request, failure rate
+3. Alert on cost spikes and latency regressions
+4. Include telemetry checks in release checklist
+
+### Example D: Governance and risk controls (Stage 8 + 9)
+
+**Scenario:** You need to justify production AI readiness to stakeholders.  
+**Applied pattern (from NIST AI RMF):**
+- **Govern:** define ownership, risk tolerance, accountability
+- **Map:** document context, intended use, and misuse scenarios
+- **Measure:** test reliability/safety and track risk indicators
+- **Manage:** monitor post-deployment, incident response, rollback and change control
+
+**Execution example:**
+1. Write intended-use and out-of-scope policy
+2. Define safety and quality thresholds before launch
+3. Add post-launch monitoring + override/escalation path
+4. Reassess risks after each major model or data change
+
+---
+
+<a id="internet-sourced-references"></a>
+## Internet-Sourced References (for continued learning)
+
+- AWS Well-Architected Agentic AI Lens (architecture and operations):  
+  https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.html
+- AWS guidance on optimizing RAG retrieval and evaluation metrics:  
+  https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentperf03-bp03.html
+- OWASP LLM Prompt Injection Prevention Cheat Sheet:  
+  https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
+- OpenTelemetry GenAI observability overview:  
+  https://opentelemetry.io/blog/2026/genai-observability/
+- NIST AI RMF 1.0 (trustworthy AI risk management):  
+  https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+- Portfolio project inspiration (ML/RAG examples):  
+  https://www.udacity.com/blog/20-machine-learning-projects-that-will-boost-your-portfolio/
+
+---
+
 ## 12-Week Execution Plan (Sample)
 
 | Weeks | Focus | Outcome |
