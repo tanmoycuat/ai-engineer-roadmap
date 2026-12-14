@@ -5,6 +5,7 @@
 | File | Focus | Best Use |
 |---|---|---|
 | [ai-engineer-roadmap-qa.md](./ai-engineer-roadmap-qa.md) | End-to-end AI Engineer roadmap with visual flow and 38 Q&A | Revision, roadmap planning, interview practice |
+| [ai-engineer-roadmap-deep-dive.md](./ai-engineer-roadmap-deep-dive.md) | In-depth breakdown by stage with deliverables, milestones, and execution plan | Deep study + project execution |
 | [Visual Roadmap](./ai-engineer-roadmap-qa.md#visual-roadmap) | One-glance flow of learning path | Quick orientation before deep study |
 
 ## Q&A Section Map

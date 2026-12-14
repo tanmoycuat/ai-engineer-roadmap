@@ -1,0 +1,252 @@
+# AI Engineer Roadmap — In-Depth Guide
+
+## How to Use This Guide
+
+Use this with the Q&A sheet:
+- **Q&A file** for recall and interview speed
+- **This deep-dive file** for execution, portfolio, and production readiness
+
+Recommended cadence:
+1. Learn concepts
+2. Build mini deliverables
+3. Run evaluation checks
+4. Publish one project artifact per stage
+
+---
+
+## Stage 1: Foundations (Python, Math, SQL, Git)
+
+### Learning goals
+- Write production-grade Python modules and APIs
+- Query/clean data with SQL and Pandas
+- Apply stats intuition to model decisions
+
+### Deep topics
+- Python: typing, async, packaging, testing, logging
+- Math: vectors, matrices, distributions, confidence intervals
+- SQL: joins, windows, aggregations, query optimization basics
+- Git: branching, rebasing basics, meaningful commit history
+
+### Hands-on deliverables
+- Build a small ETL script + test suite
+- Create a reproducible notebook/script pair from raw CSV to clean dataset
+- Add CI for lint + tests
+
+### Exit criteria
+- You can debug Python exceptions quickly
+- You can explain p-value vs confidence interval in plain language
+- You can model a simple data pipeline with version control
+
+---
+
+## Stage 2: ML Fundamentals
+
+### Learning goals
+- Understand modeling workflow end-to-end
+- Select metrics based on business risk
+- Build and compare strong baselines
+
+### Deep topics
+- Bias/variance trade-off
+- Data leakage and split strategy
+- Class imbalance handling
+- Feature engineering and feature stores (intro)
+
+### Hands-on deliverables
+- Train 3 baseline models on one tabular dataset
+- Add calibration + error analysis report
+- Build model card (scope, limitations, ethics notes)
+
+### Exit criteria
+- You can justify metric choice with business context
+- You can identify leakage from a pipeline
+- You can produce a reproducible experiment log
+
+---
+
+## Stage 3: Deep Learning and LLM Basics
+
+### Learning goals
+- Understand neural training loops and optimization behavior
+- Build intuition for embeddings and transformer attention
+
+### Deep topics
+- Optimization: learning rate schedules, regularization, early stopping
+- Transformer stack: tokenization, positional encoding, attention heads
+- Embedding geometry: similarity, clustering, retrieval signals
+
+### Hands-on deliverables
+- Fine-tune a small model on a constrained task
+- Build embedding-based semantic search demo
+- Analyze failure examples with confusion/error slices
+
+### Exit criteria
+- You can explain why a model overfits and how to fix it
+- You can choose embedding model + distance metric with rationale
+
+---
+
+## Stage 4: Prompt Engineering and LLM API Patterns
+
+### Learning goals
+- Build reliable prompt templates
+- Enforce strict output contracts
+
+### Deep topics
+- Prompt decomposition (system/task/context/output)
+- Structured outputs (JSON schema/Pydantic validation)
+- Determinism tactics: retries, guard conditions, validators
+
+### Hands-on deliverables
+- Prompt library with versioning
+- Schema-validated extraction service
+- Failure taxonomy (hallucination, omission, format break)
+
+### Exit criteria
+- API outputs are machine-consumable with low parse failure
+- Prompt changes are versioned and testable
+
+---
+
+## Stage 5: RAG and Retrieval Engineering
+
+### Learning goals
+- Design high-quality retrieval pipelines
+- Improve grounding and citation quality
+
+### Deep topics
+- Document chunking and metadata design
+- Dense vs sparse retrieval and hybrid search
+- Reranking strategies and latency trade-offs
+- Context window budgeting and citation policies
+
+### Hands-on deliverables
+- RAG app with source-cited answers
+- Retrieval eval suite (recall@k, hit rate, MRR)
+- Comparison report: baseline vs reranker vs hybrid
+
+### Exit criteria
+- You can improve retrieval metrics with a clear change log
+- You can trace answer sentences back to sources
+
+---
+
+## Stage 6: Agentic AI and Tooling
+
+### Learning goals
+- Build tool-using workflows safely
+- Control plan/act/observe loops
+
+### Deep topics
+- Tool selection and tool schema design
+- State management and memory boundaries
+- Timeout/retry strategies and loop guards
+- Human-in-the-loop checkpoints for sensitive actions
+
+### Hands-on deliverables
+- Agent workflow with 2–3 tools (search, calculator, API)
+- Safety policy (allow/deny list + action budget)
+- Trace log for each step (inputs, decisions, outcomes)
+
+### Exit criteria
+- Agent has bounded behavior and measurable success rate
+- You can explain and reproduce failure modes
+
+---
+
+## Stage 7: Evaluation, Observability, and Cost
+
+### Learning goals
+- Treat quality as a measurable system property
+- Track reliability, latency, and cost together
+
+### Deep topics
+- Golden dataset design and regression gates
+- LLM-as-judge pitfalls and calibration
+- Tracing and prompt/version correlation
+- Cost controls: caching, model routing, prompt compression
+
+### Hands-on deliverables
+- Eval pipeline runnable in CI
+- Dashboard for quality + latency + tokens
+- Release gate policy for model/prompt updates
+
+### Exit criteria
+- You can block a bad release with objective evidence
+- You can explain cost/performance trade-offs numerically
+
+---
+
+## Stage 8: Production, Security, and MLOps
+
+### Learning goals
+- Deploy AI features safely and repeatedly
+- Defend against common LLM security risks
+
+### Deep topics
+- CI/CD for model/prompt/retrieval changes
+- Canary rollout and rollback playbooks
+- Prompt injection defenses and output filtering
+- PII controls, auditing, access boundaries
+
+### Hands-on deliverables
+- Containerized service with health checks
+- Staged deployment (dev/stage/prod)
+- Security checklist + incident response playbook
+
+### Exit criteria
+- Deployment is automated and observable
+- Security controls are explicit, tested, and documented
+
+---
+
+## Stage 9: Career, Portfolio, and Interview Positioning
+
+### Must-have portfolio projects
+1. **Production RAG assistant** with retrieval metrics and grounded citations
+2. **Agent workflow system** with tool safety controls and run traces
+3. **Evaluation platform** with golden set + regression gating
+
+### What interviewers want to hear
+- Trade-off reasoning (quality vs cost vs latency)
+- Failure analysis and remediation strategy
+- Production ownership (monitoring, rollback, reliability)
+
+### Portfolio packaging checklist
+- Architecture diagram
+- Measurable baseline and improved results
+- Known limitations and next iteration plan
+- Clear README + demo + reproducible setup
+
+---
+
+## 12-Week Execution Plan (Sample)
+
+| Weeks | Focus | Outcome |
+|---|---|---|
+| 1–2 | Foundations refresh | Reliable Python/SQL workflow + CI |
+| 3–4 | ML fundamentals | Baseline ML report with error analysis |
+| 5–6 | LLM + prompting | Schema-safe LLM service |
+| 7–8 | RAG engineering | Grounded RAG prototype + retrieval metrics |
+| 9–10 | Agents + safety | Tool agent with bounded execution |
+| 11–12 | Eval + production | CI eval gates + monitored deployment |
+
+---
+
+## Common Mistakes to Avoid
+
+- Building demos without evaluation baselines
+- Ignoring retrieval quality and blaming only the model
+- No schema validation on LLM outputs
+- Shipping without guardrails and observability
+- Optimizing model quality while ignoring cost/latency budgets
+
+---
+
+## Final Readiness Checklist
+
+- [ ] I can design an end-to-end AI system from user problem to deployment.
+- [ ] I can measure quality and prevent regressions.
+- [ ] I can explain trade-offs with numbers and evidence.
+- [ ] I can operate a secure, monitored, production AI workflow.
+- [ ] I have 2–3 portfolio projects with clear impact and documentation.
