@@ -289,18 +289,43 @@ Recommended cadence:
 <a id="internet-sourced-references"></a>
 ## Internet-Sourced References (for continued learning)
 
-- AWS Well-Architected Agentic AI Lens (architecture and operations):  
-  https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.html
-- AWS guidance on optimizing RAG retrieval and evaluation metrics:  
-  https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentperf03-bp03.html
-- OWASP LLM Prompt Injection Prevention Cheat Sheet:  
-  https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
-- OpenTelemetry GenAI observability overview:  
-  https://opentelemetry.io/blog/2026/genai-observability/
-- NIST AI RMF 1.0 (trustworthy AI risk management):  
-  https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
-- Portfolio project inspiration (ML/RAG examples):  
-  https://www.udacity.com/blog/20-machine-learning-projects-that-will-boost-your-portfolio/
+- **AWS**
+  - AWS Well-Architected Agentic AI Lens (architecture and operations):  
+    https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentic-ai-lens.html
+  - AWS guidance on optimizing RAG retrieval and evaluation metrics:  
+    https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentperf03-bp03.html
+
+- **Azure**
+  - Azure Well-Architected Framework:  
+    https://learn.microsoft.com/azure/well-architected/
+  - Azure architecture guidance for advanced RAG patterns:  
+    https://learn.microsoft.com/azure/developer/ai/advanced-retrieval-augmented-generation
+
+- **GCP**
+  - Generative AI with Vertex AI architecture center:  
+    https://cloud.google.com/architecture/gen-ai
+  - RAG with Vertex AI and Vector Search reference architecture:  
+    https://cloud.google.com/architecture/gen-ai-rag-vertex-ai-vector-search
+
+- **Open source orchestration frameworks**
+  - LangChain documentation:  
+    https://python.langchain.com/docs/introduction/
+  - LangGraph documentation:  
+    https://langchain-ai.github.io/langgraph/
+  - LlamaIndex documentation:  
+    https://docs.llamaindex.ai/
+
+- **Security and governance**
+  - OWASP LLM Prompt Injection Prevention Cheat Sheet:  
+    https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
+  - NIST AI RMF 1.0 (trustworthy AI risk management):  
+    https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+
+- **Observability and portfolio building**
+  - OpenTelemetry GenAI observability overview:  
+    https://opentelemetry.io/blog/2026/genai-observability/
+  - Portfolio project inspiration (ML/RAG examples):  
+    https://www.udacity.com/blog/20-machine-learning-projects-that-will-boost-your-portfolio/
 
 ---
 
