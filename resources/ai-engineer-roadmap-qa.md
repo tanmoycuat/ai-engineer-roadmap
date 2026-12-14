@@ -151,10 +151,10 @@ A31. Reliable deployment, monitoring, rollback strategy, eval gates, security co
 A32. Prompt injection, data leakage, insecure tool execution, jailbreaks, and weak access controls.
 
 **Q33. What should CI/CD include for AI apps?**  
-A33. Unit/integration tests, eval suite checks, schema checks, policy checks, and staged rollout controls.
+A33. Unit/integration tests, eval suite checks, schema checks, policy checks, **container image build/scan**, and staged rollout controls.
 
-**Q34. Why is model/version registry important?**  
-A34. It ensures traceability and reproducibility across model, prompt, retrieval index, and deployment versions.
+**Q34. Why do containers and Kubernetes matter for AI apps?**  
+A34. Containers give reproducible runtime environments, and Kubernetes provides scalable deployment, health checks, rolling updates, and easier multi-service operations.
 
 <a id="sec9"></a>
 ## 9) Career and Portfolio Strategy (Future-Proofing)

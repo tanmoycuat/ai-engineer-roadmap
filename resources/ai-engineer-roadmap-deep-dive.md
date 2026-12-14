@@ -185,17 +185,22 @@ Recommended cadence:
 
 ### Deep topics
 - CI/CD for model/prompt/retrieval changes
+- Containerization fundamentals (Dockerfile layering, image tagging, scanning)
+- Kubernetes fundamentals (Deployments, Services, ConfigMaps/Secrets, probes)
 - Canary rollout and rollback playbooks
 - Prompt injection defenses and output filtering
 - PII controls, auditing, access boundaries
 
 ### Hands-on deliverables
 - Containerized service with health checks
+- Kubernetes manifests or Helm chart for API + worker + vector store dependencies
+- Horizontal scaling and readiness/liveness probe configuration
 - Staged deployment (dev/stage/prod)
 - Security checklist + incident response playbook
 
 ### Exit criteria
 - Deployment is automated and observable
+- You can deploy and roll back a containerized AI app on Kubernetes safely
 - Security controls are explicit, tested, and documented
 
 ---
@@ -314,6 +319,10 @@ Recommended cadence:
     https://langchain-ai.github.io/langgraph/
   - LlamaIndex documentation:  
     https://docs.llamaindex.ai/
+  - Kubernetes documentation:  
+    https://kubernetes.io/docs/
+  - Docker documentation:  
+    https://docs.docker.com/
 
 - **Security and governance**
   - OWASP LLM Prompt Injection Prevention Cheat Sheet:  
